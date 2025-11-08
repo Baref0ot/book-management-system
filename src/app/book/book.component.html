@@ -1,0 +1,14 @@
+
+<div>
+    <input [(ngModel)]="title" type="text" placeholder="Book Title" />
+    <input [(ngModel)]="author" type="text" placeholder="Author" />
+</div>
+
+<button (click)="addBook()">Add Book</button>
+
+<ul>
+    <li *ngFor="let book of bookArray; index as i">
+        {{book.title}} {{book.author}}
+        <button (click)="deleteBook(i)">Delete</button>
+    </li>
+</ul>
